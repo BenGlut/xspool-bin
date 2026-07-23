@@ -1,0 +1,1 @@
+{"name":"xspool","version":"0.0.1647","new_install_prompt_erase":true,"builds":[{"chipFamily":"ESP32","parts":[{"path":"webusb/xspool-firmware-dev.bin","offset":0}]}]}
