@@ -3,6 +3,15 @@
 > ### ▶️ Installer / Installateur : **https://benglut.github.io/xspool-bin/**
 > Open in **Chrome / Edge (desktop)**, plug your **ESP32** in via USB, choose **Stable** or **Beta**, and click to install.
 
+### 🗺️ XSpool — where is what / où trouver quoi
+
+| | Link / Lien | Repo |
+|---|---|---|
+| 📖 **Documentation** | https://benglut.github.io/xspool/ | [`BenGlut/xspool`](https://github.com/BenGlut/xspool) |
+| ▶️ **Web installer / Installateur** | https://benglut.github.io/xspool-bin/ *(aussi / also : [/xspool/install/](https://benglut.github.io/xspool/install/))* | **this repo / ce dépôt** — [`BenGlut/xspool-bin`](https://github.com/BenGlut/xspool-bin) |
+
+*This repo holds the **firmware binaries + installer**. For usage/setup docs, see the [documentation site](https://benglut.github.io/xspool/) above. / Ce dépôt contient les **binaires firmware + l'installateur**. Pour la doc d'utilisation, voir le [site de documentation](https://benglut.github.io/xspool/) ci-dessus.*
+
 *(English first — version française plus bas.)*
 
 ---
